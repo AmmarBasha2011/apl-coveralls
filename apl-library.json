@@ -1,20 +1,20 @@
 {
-  "name": "coveralls",
-  "package": "coveralls",
-  "version": "1.0.0",
-  "title": "مكتبة coveralls — مكتبة coveralls للغة APL للغة APL",
-  "description": "مكتبة coveralls للغة APL. كلمات عربية للغة APL تلف حزمة coveralls.",
-  "entry": "coveralls_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coveralls"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coveralls"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coveralls"
+ "name": "coveralls",
+ "package": "coveralls",
+ "version": "1.0.0",
+ "title": "مكتبة coveralls للغة APL",
+ "description": "مكتبة coveralls للغة APL. كلمات عربية للغة APL تلف حزمة coveralls.",
+ "entry": "coveralls_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coveralls"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coveralls"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coveralls"
 }
