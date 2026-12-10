@@ -3,7 +3,7 @@
  "package": "coveralls",
  "version": "1.0.0",
  "title": "مكتبة coveralls للغة APL",
- "description": "مكتبة coveralls للغة APL. كلمات عربية للغة APL تلف حزمة coveralls.",
+ "description": "رفع إحصاءات التغطية إلى coveralls.io بأسماء عربية: بناء البيانات والتقرير.",
  "entry": "coveralls_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
